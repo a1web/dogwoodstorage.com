@@ -1,0 +1,24 @@
+@charset "utf-8";
+/****** Map ***********/
+dl.map.on {position:relative;width:352px;height:213px;background:url(map.jpg) no-repeat;text-align:left;margin:0px;padding:0px;}
+dl.map.on dt {list-style:none;display:inline;}
+dl.map.on dd {position:absolute;left:-9999px;width:86px;padding:3px;border:#222 0px solid;background:#3a3738;z-index:11;color:#FFF;font: bold 11px/1.4em Arial;text-align:center;}
+dl.map.on a.lo {display:block;position:absolute;text-indent:-9999px;width:11px;height:10px;outline:none;z-index:10;text-decoration:none;}
+/* START OF CSS FOR MAP POINTS */
+dl.map.on a#WA {top:11px;left:38px;}dl.map.on a#OR {top:36px;left:29px;}dl.map.on a#CA {top:89px;left:19px;}
+dl.map.on a#AK {top:164px;left:19px;}dl.map.on a#ID {top:45px;left:60px;}dl.map.on a#NV {top:77px;left:43px;}
+dl.map.on a#MT {top:24px;left:91px;}dl.map.on a#UT {top:85px;left:71px;}dl.map.on a#AZ {top:122px;left:65px;}
+dl.map.on a#WY {top:57px;left:99px;}dl.map.on a#CO {top:89px;left:107px;}dl.map.on a#NM {top:125px;left:102px;}
+dl.map.on a#ND {top:27px;left:140px;}dl.map.on a#SD {top:48px;left:140px;}dl.map.on a#NE {top:72px;left:143px;}
+dl.map.on a#KS {top:96px;left:151px;}dl.map.on a#OK {top:121px;left:157px;}dl.map.on a#TX {top:153px;left:145px;}
+dl.map.on a#MN {top:36px;left:173px;}dl.map.on a#IA {top:68px;left:179px;}dl.map.on a#MO {top:97px;left:187px;}
+dl.map.on a#AR {top:125px;left:189px;}dl.map.on a#LA {top:164px;left:191px;}dl.map.on a#HI {top:190px;left:112px;}
+dl.map.on a#WI {top:47px;left:200px;}dl.map.on a#IL {top:83px;left:205px;}dl.map.on a#MS {top:141px;left:207px;}
+dl.map.on a#MI {top:57px;left:232px;}dl.map.on a#IN {top:80px;left:227px;}dl.map.on a#KY {top:103px;left:236px;}
+dl.map.on a#TN {top:116px;left:228px;}dl.map.on a#AL {top:140px;left:227px;}dl.map.on a#OH {top:80px;left:245px;}
+dl.map.on a#WV {top:90px;left:259px;}dl.map.on a#SC {top:128px;left:264px;}dl.map.on a#GA {top:139px;left:248px;}
+dl.map.on a#FL {top:176px;left:267px;}dl.map.on a#PA {top:69px;left:275px;}dl.map.on a#VA {top:96px;left:276px;}
+dl.map.on a#NC {top:113px;left:275px;}dl.map.on a#NY {top:52px;left:286px;}dl.map.on a#ME {top:22px;left:316px;}
+dl.map.on a#NH {top:13px;left:264px;}dl.map.on a#VT {top:23px;left:264px;}dl.map.on a#MA {top:50px;left:339px;}
+dl.map.on a#RI {top:59px;left:333px;}dl.map.on a#CT {top:68px;left:330px;}dl.map.on a#NJ {top:77px;left:325px;}
+dl.map.on a#DE {top:86px;left:320px;}dl.map.on a#MD {top:95px;left:315px;}
